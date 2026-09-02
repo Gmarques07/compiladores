@@ -1,6 +1,15 @@
-lex.yy.c
-
 q1/q1
 q2/q2
 q3/q3
 q4/q4
+
+# Arquivos gerados pelo Flex
+lex.yy.c
+
+# Arquivos gerados pelo Bison
+*.tab.c
+*.tab.h
+
+# Arquivos executaveis compilados 
+calc
+decl
